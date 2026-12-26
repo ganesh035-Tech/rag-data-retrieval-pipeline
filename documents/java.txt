@@ -1,0 +1,3 @@
+﻿Java is a high-level, object-oriented programming language.
+It is widely used in enterprise applications, Android development, and backend systems.
+Java supports platform independence through the Java Virtual Machine.

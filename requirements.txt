@@ -1,0 +1,5 @@
+chromadb
+sentence-transformers
+numpy
+rank-bm25
+pypdf
